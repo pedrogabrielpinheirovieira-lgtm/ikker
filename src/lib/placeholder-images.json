@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-calm",
+      "description": "A calm and peaceful abstract background with lavender tones.",
+      "imageUrl": "https://images.unsplash.com/photo-1629194893765-3a904e9080dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YWJzdHJhY3QlMjBsYXZlbmRlcnxlbnwwfHx8fDE3NjgzOTk0ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract lavender"
+    },
+    {
+      "id": "testimonial-mother-1",
+      "description": "Profile picture of a happy mother for a testimonial.",
+      "imageUrl": "https://images.unsplash.com/photo-1609505848912-b7c3b8b4beda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2ODMzNTg3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "testimonial-mother-2",
+      "description": "Profile picture of another happy mother for a testimonial.",
+      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzY4MzQ4NTkzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "testimonial-mother-3",
+      "description": "Profile picture of a third happy mother for a testimonial.",
+      "imageUrl": "https://images.unsplash.com/photo-1521146764736-56c929d59c83?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwZXJzb24lMjBmYWNlfGVufDB8fHx8MTc2ODMyODg4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person face"
+    },
+    {
+      "id": "mother-baby",
+      "description": "A mother holding her baby peacefully",
+      "imageUrl": "https://images.unsplash.com/photo-1582486225644-aeacf6aa0b1b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb3RoZXIlMjBiYWJ5fGVufDB8fHx8MTc2ODQyMDU5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mother baby"
+    }
+  ]
 }

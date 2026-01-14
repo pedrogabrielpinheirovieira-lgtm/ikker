@@ -1,0 +1,78 @@
+'use server';
+
+import {
+  routineOptimizationSuggestions,
+  type RoutineOptimizationInput,
+} from '@/ai/flows/routine-optimization-suggestions';
+import {
+  predictNightTimeDisruptions,
+  type PredictNightTimeDisruptionsInput,
+} from '@/ai/flows/night-time-disruption-forecast';
+
+export type AiState = {
+  result?: any;
+  error?: string;
+  formId?: string;
+};
+
+export async function getRoutineSuggestions(
+  prevState: AiState,
+  formData: FormData
+): Promise<AiState> {
+  const babyAgeMonths = Number(formData.get('babyAgeMonths'));
+  const currentSleepPatterns = formData.get('currentSleepPatterns') as string;
+  const establishedRoutine = formData.get('establishedRoutine') as string;
+
+  if (!babyAgeMonths || !currentSleepPatterns || !establishedRoutine) {
+    return {
+      error: 'Por favor, preencha todos os campos obrigatórios.',
+      formId: 'routine-optimization',
+    };
+  }
+
+  try {
+    const input: RoutineOptimizationInput = {
+      babyAgeMonths,
+      currentSleepPatterns,
+      establishedRoutine,
+      feedingTimes: 'N/A no formulário simplificado',
+      historicalSleepData: 'N/A no formulário simplificado',
+    };
+    const result = await routineOptimizationSuggestions(input);
+    return { result, formId: 'routine-optimization' };
+  } catch (e: any) {
+    return {
+      error: e.message || 'Ocorreu um erro ao gerar sugestões.',
+      formId: 'routine-optimization',
+    };
+  }
+}
+
+export async function getDisruptionForecast(
+  prevState: AiState,
+  formData: FormData
+): Promise<AiState> {
+  const routineDetails = formData.get('routineDetails') as string;
+  const historicalData = formData.get('historicalData') as string;
+
+  if (!routineDetails || !historicalData) {
+    return {
+      error: 'Por favor, preencha todos os campos obrigatórios.',
+      formId: 'disruption-forecast',
+    };
+  }
+
+  try {
+    const input: PredictNightTimeDisruptionsInput = {
+      routineDetails,
+      historicalData,
+    };
+    const result = await predictNightTimeDisruptions(input);
+    return { result, formId: 'disruption-forecast' };
+  } catch (e: any) {
+    return {
+      error: e.message || 'Ocorreu um erro ao gerar a previsão.',
+      formId: 'disruption-forecast',
+    };
+  }
+}
