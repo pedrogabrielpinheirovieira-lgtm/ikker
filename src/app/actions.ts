@@ -8,6 +8,10 @@ import {
   predictNightTimeDisruptions,
   type PredictNightTimeDisruptionsInput,
 } from '@/ai/flows/night-time-disruption-forecast';
+import {
+  generateTroubleshootingTips,
+  type TroubleshootingInput,
+} from '@/ai/flows/personalized-troubleshooting';
 
 export type AiState = {
   result?: any;
@@ -76,3 +80,35 @@ export async function getDisruptionForecast(
     };
   }
 }
+
+export async function getTroubleshootingTips(
+  prevState: AiState,
+  formData: FormData
+): Promise<AiState> {
+  const babyAgeMonths = Number(formData.get('babyAgeMonths'));
+  const disruptions = formData.get('disruptions') as string;
+  const currentRoutine = formData.get('currentRoutine') as string;
+
+  if (!babyAgeMonths || !disruptions || !currentRoutine) {
+    return {
+      error: 'Por favor, preencha todos os campos obrigatórios.',
+      formId: 'troubleshooting',
+    };
+  }
+
+  try {
+    const input: TroubleshootingInput = {
+      babyAgeMonths,
+      disruptions,
+      currentRoutine,
+    };
+    const result = await generateTroubleshootingTips(input);
+    return { result, formId: 'troubleshooting' };
+  } catch (e: any) {
+    return {
+      error: e.message || 'Ocorreu um erro ao gerar as dicas.',
+      formId: 'troubleshooting',
+    };
+  }
+}
+
