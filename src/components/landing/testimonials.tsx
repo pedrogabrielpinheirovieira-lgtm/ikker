@@ -2,25 +2,26 @@ import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Card, CardContent } from '@/components/ui/card';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
+import { Star } from 'lucide-react';
 
 const testimonials = [
   {
     id: 1,
     name: 'Juliana P.',
     avatarId: 'testimonial-mother-1',
-    text: 'Eu estava no meu limite, achei que não ia aguentar. A rotina mudou TUDO. O Lucas agora dorme 5 horas seguidas. É um milagre!',
+    text: 'Eu estava no meu limite. Achei que não ia aguentar. A rotina 3-3-3 não fez milagre, mas me deu PREVISIBILIDADE. Saber o que esperar já aliviou 80% do meu cansaço. O Lucas agora emenda 4, 5 horas de sono. Para mim, isso é tudo.',
   },
   {
     id: 2,
     name: 'Fernanda L.',
     avatarId: 'testimonial-mother-2',
-    text: 'Funciona mesmo! A Beatriz agora dorme a noite toda. Inacreditável! Obrigada por me devolver a paz.',
+    text: 'Eu só precisava de um norte. A Rotina 3-3-3 me deu isso. A Beatriz ainda acorda, mas agora eu sei o que fazer, não entro mais em pânico. A sensação de ter o controle de volta não tem preço. Funciona mesmo!',
   },
   {
     id: 3,
     name: 'Carla S.',
     avatarId: 'testimonial-mother-3',
-    text: 'O melhor é a previsibilidade. Eu sei o que esperar e não me sinto mais perdida. Recomendo para todas as mães.',
+    text: 'O melhor é a clareza. Eu sei o que esperar e não me sinto mais perdida ou culpada quando ele acorda. A gente se ajusta e volta a dormir. Simples assim. Recomendo para todas as mães que estão se sentindo sozinhas nessa.',
   },
 ];
 
@@ -32,9 +33,16 @@ export function Testimonials() {
           (img) => img.id === testimonial.avatarId
         );
         return (
-          <Card key={testimonial.id} className="flex flex-col">
+          <Card key={testimonial.id} className="flex flex-col bg-card">
             <CardContent className="pt-6 flex-1 flex flex-col">
-              <p className="text-muted-foreground flex-1">"{testimonial.text}"</p>
+              <div className="flex text-yellow-400 mb-2">
+                <Star className="w-5 h-5 fill-current" />
+                <Star className="w-5 h-5 fill-current" />
+                <Star className="w-5 h-5 fill-current" />
+                <Star className="w-5 h-5 fill-current" />
+                <Star className="w-5 h-5 fill-current" />
+              </div>
+              <blockquote className="text-muted-foreground flex-1">"{testimonial.text}"</blockquote>
               <div className="mt-4 flex items-center gap-4">
                 <Avatar>
                   {avatarImage && (
