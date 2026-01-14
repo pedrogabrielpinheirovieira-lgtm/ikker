@@ -1,4 +1,4 @@
-import { MoonStar } from 'lucide-react';
+import Image from 'next/image';
 import Link from 'next/link';
 
 export function Footer() {
@@ -6,12 +6,15 @@ export function Footer() {
     <footer className="bg-secondary">
       <div className="container mx-auto flex flex-col items-center justify-between gap-4 px-4 py-8 md:flex-row md:px-6">
         <div className="flex items-center gap-2">
-          <MoonStar className="h-6 w-6 text-primary" />
-          <span className="font-headline text-xl font-semibold text-foreground">
-            Night Guardian
-          </span>
+           <Image 
+            src="https://i.imgur.com/qBrtDDH.png"
+            alt="Night Guardian Logo"
+            width={150}
+            height={33}
+            className="object-contain invert dark:invert-0"
+          />
         </div>
-        <p className="text-sm text-muted-foreground">
+        <p className="text-sm text-muted-foreground text-center">
           &copy; {new Date().getFullYear()} Night Guardian. Todos os direitos reservados.
         </p>
         <div className="flex gap-4">

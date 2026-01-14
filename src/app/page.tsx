@@ -9,8 +9,6 @@ import {
   Siren,
   ThumbsUp,
   Users2,
-  Video,
-  X,
   XCircle,
 } from 'lucide-react';
 
@@ -27,6 +25,7 @@ import { Header } from '@/components/landing/header';
 import { Footer } from '@/components/landing/footer';
 import { Testimonials } from '@/components/landing/testimonials';
 import { AiPlaygroundTroubleshoot } from '@/components/landing/ai-playground-troubleshoot';
+import { VSLPlayer } from '@/components/landing/vsl-player';
 
 const empathyPoints = [
   {
@@ -70,13 +69,9 @@ const howItWorksSteps = [
 ];
 
 export default function Home() {
-  const heroImage = PlaceHolderImages.find(
-    (img) => img.id === 'mother-baby-night'
-  );
   const authorImage = PlaceHolderImages.find(
     (img) => img.id === 'author-photo'
   );
-  const vslImage = PlaceHolderImages.find((img) => img.id === 'vsl-placeholder');
   const beforeAfterImage = PlaceHolderImages.find(
     (img) => img.id === 'before-after-baby'
   );
@@ -86,24 +81,13 @@ export default function Home() {
     <div className="flex min-h-screen flex-col bg-background text-foreground">
       <Header />
       <main className="flex-1">
-        {/* 1. PRIMEIRA DOBRA */}
-        <section className="relative w-full bg-secondary pb-12 pt-28 md:pt-40">
-          <div className="container mx-auto px-4 md:px-6 text-center relative z-10">
-            <div className="max-w-4xl mx-auto">
-              {heroImage && (
-                <div className="relative aspect-video rounded-lg overflow-hidden shadow-2xl mb-8">
-                  <Image
-                    src={heroImage.imageUrl}
-                    alt={heroImage.description}
-                    fill
-                    className="object-cover"
-                    data-ai-hint={heroImage.imageHint}
-                    priority
-                  />
-                  <div className="absolute inset-0 bg-black/30"></div>
-                </div>
-              )}
-
+        {/* 1. PRIMEIRA DOBRA E VSL */}
+        <section
+          id="vsl"
+          className="w-full bg-secondary pb-12 pt-32 md:pt-40"
+        >
+          <div className="container mx-auto px-4 md:px-6">
+            <div className="text-center max-w-4xl mx-auto">
               <h1 className="font-headline text-3xl md:text-4xl lg:text-5xl tracking-tight">
                 Se o seu bebê acorda toda madrugada, o problema não é você — é a
                 falta de uma rotina clara.
@@ -113,44 +97,16 @@ export default function Home() {
                 devolver a previsibilidade para mães exaustas.
               </p>
             </div>
-          </div>
-        </section>
-
-        {/* VSL Section */}
-        <section id="vsl" className="py-12 md:py-16 bg-secondary">
-          <div className="container mx-auto px-4 md:px-6">
-            <div className="text-center max-w-3xl mx-auto">
-              <h2 className="font-headline text-2xl md:text-3xl text-primary">
+            <div className="mt-8 max-w-4xl mx-auto">
+               <h2 className="font-headline text-center text-2xl md:text-3xl text-primary mb-4">
                 Assista antes de desistir — isso pode mudar suas noites.
               </h2>
-            </div>
-            <div className="mt-8 max-w-4xl mx-auto">
-              <Card className="overflow-hidden shadow-2xl">
-                <div className="aspect-video relative group bg-black">
-                  {vslImage && (
-                    <Image
-                      src={vslImage.imageUrl}
-                      alt={vslImage.description}
-                      fill
-                      className="object-cover opacity-80"
-                      data-ai-hint={vslImage.imageHint}
-                    />
-                  )}
-                  <div className="absolute inset-0 flex items-center justify-center">
-                    <Button
-                      variant="ghost"
-                      className="h-24 w-24 rounded-full bg-white/30 backdrop-blur-sm group-hover:bg-white/50 transition-all"
-                    >
-                      <Video className="h-12 w-12 text-white" />
-                    </Button>
-                  </div>
-                </div>
-              </Card>
+              <VSLPlayer />
             </div>
             <div className="mt-8 text-center">
               <Button
                 size="lg"
-                className="font-headline tracking-wide text-lg h-14 px-10 animate-pulse"
+                className="font-headline tracking-wide text-lg h-14 px-10 animate-pulse bg-green-600 hover:bg-green-700 text-white"
               >
                 Quero Sair do Caos Noturno Agora
               </Button>
@@ -454,28 +410,28 @@ export default function Home() {
                 </CardHeader>
                 <CardContent className="space-y-4 text-red-800">
                   <li className="flex items-start gap-3">
-                    <X className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
+                    <CheckCircle2 className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
                     <span>
                       Para quem busca uma <b>fórmula mágica</b> para o bebê
                       dormir 12 horas seguidas.
                     </span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <X className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
+                    <CheckCircle2 className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
                     <span>
                       Para quem <b>não está disposta a aplicar</b> uma rotina com
                       consistência.
                     </span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <X className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
+                    <CheckCircle2 className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
                     <span>
                       Para quem procura <b>conselhos médicos</b> ou
                       diagnósticos complexos.
                     </span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <X className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
+                    <CheckCircle2 className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
                     <span>
                       Para quem acredita em métodos de “treinamento de sono”{' '}
                       <b>rígidos e de abandono.</b>
@@ -515,7 +471,7 @@ export default function Home() {
                 </p>
                 <Button
                   size="lg"
-                  className="w-full mt-6 font-headline tracking-wide h-12 text-lg"
+                  className="w-full mt-6 font-headline tracking-wide h-12 text-lg bg-green-600 hover:bg-green-700 text-white"
                 >
                   Quero Acesso Imediato à Rotina 3-3-3
                 </Button>
@@ -593,4 +549,3 @@ export default function Home() {
     </div>
   );
 }
-
