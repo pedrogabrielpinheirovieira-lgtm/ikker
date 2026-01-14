@@ -11,7 +11,7 @@ export function Footer() {
             alt="Night Guardian Logo"
             width={150}
             height={33}
-            className="object-contain invert dark:invert-0"
+            className="object-contain mix-blend-multiply dark:mix-blend-normal"
           />
         </div>
         <p className="text-sm text-muted-foreground text-center">

@@ -9,7 +9,7 @@ export function Header() {
           alt="Night Guardian Logo"
           width={180}
           height={40}
-          className="object-contain"
+          className="object-contain mix-blend-multiply dark:mix-blend-normal"
           priority
         />
       </div>
