@@ -71,7 +71,7 @@ const features = [
 ];
 
 export default function Home() {
-  const heroImage = PlaceHolderImages.find((img) => img.id === 'hero-calm');
+  const heroImage = PlaceHolderImages.find((img) => img.id === 'mother-baby-night');
 
   return (
     <div className="flex min-h-screen flex-col">
@@ -91,15 +91,14 @@ export default function Home() {
           <div className="container mx-auto px-4 md:px-6 text-center relative z-10">
             <div className="max-w-3xl mx-auto">
               <h1 className="font-headline text-4xl md:text-5xl lg:text-6xl tracking-tight text-foreground">
-                Transforme noites de caos em momentos de paz.
+                Você não está falhando. Você só está exausta.
               </h1>
               <p className="mt-6 max-w-2xl mx-auto text-lg md:text-xl text-muted-foreground">
-                O guia da Rotina 3-3-3 para mães exaustas que buscam alívio e
-                previsibilidade. Chega de noites em claro.
+                Uma rotina noturna simples para te devolver a clareza e a previsibilidade, sem promessas milagrosas.
               </p>
               <div className="mt-8">
                 <Button size="lg" className="font-headline tracking-wide">
-                  Criar Minha Rotina de Alívio
+                  Quero entender como
                 </Button>
               </div>
             </div>

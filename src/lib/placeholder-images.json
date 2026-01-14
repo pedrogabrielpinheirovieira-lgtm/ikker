@@ -1,10 +1,10 @@
 {
   "placeholderImages": [
     {
-      "id": "hero-calm",
-      "description": "A calm and peaceful abstract background with lavender tones.",
-      "imageUrl": "https://images.unsplash.com/photo-1629194893765-3a904e9080dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YWJzdHJhY3QlMjBsYXZlbmRlcnxlbnwwfHx8fDE3NjgzOTk0ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "abstract lavender"
+      "id": "mother-baby-night",
+      "description": "A tired but loving mother holding her baby at night.",
+      "imageUrl": "https://images.unsplash.com/photo-1515488033-149691313188?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtb3RoZXIlMjBiYWJ5JTIwbmlnaHR8ZW58MHx8fHwxNzY4NTI2NzU5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mother baby"
     },
     {
       "id": "testimonial-mother-1",
