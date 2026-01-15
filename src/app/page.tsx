@@ -125,8 +125,8 @@ export default function Home() {
 
         {/* New Video Section */}
         <section className="py-12 md:py-24 bg-card">
-          <div className="container mx-auto px-4 md:px-6">
-            <div className="mx-auto max-w-3xl">
+          <div className="container mx-auto flex flex-col items-center gap-6 px-4 md:px-6">
+            <div className="mx-auto w-full max-w-3xl">
               <Card className="overflow-hidden shadow-lg">
                 <CardContent className="p-0">
                   <Image
@@ -138,6 +138,15 @@ export default function Home() {
                   />
                 </CardContent>
               </Card>
+            </div>
+            <div className="w-full max-w-2xl">
+              <Button
+                variant="destructive"
+                size="lg"
+                className="h-14 w-full text-lg font-bold"
+              >
+                Quero organizar a noite do meu bebê agora
+              </Button>
             </div>
           </div>
         </section>
