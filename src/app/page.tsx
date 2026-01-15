@@ -175,6 +175,30 @@ export default function Home() {
             </div>
         </section>
 
+        {/* New Image and CTA Section */}
+        <section className="py-12 md:py-24 bg-card">
+          <div className="container mx-auto flex flex-col items-center gap-6 px-4 md:px-6">
+            <div className="mx-auto w-full max-w-4xl">
+              <Image
+                src="https://imgur.com/T3QRzc0.png"
+                alt="Rotina 3-3-3 Bônus"
+                width={1280}
+                height={720}
+                layout="responsive"
+                className="rounded-lg shadow-lg"
+              />
+            </div>
+            <div className="w-full max-w-2xl mt-6">
+              <Button
+                size="lg"
+                className="h-14 w-full text-lg font-bold bg-primary hover:bg-primary/90"
+              >
+                Quero organizar a noite do meu bebê agora
+              </Button>
+            </div>
+          </div>
+        </section>
+
         {/* Guarantee Section */}
         <section className="py-12 md:py-24 bg-secondary">
             <div className="container mx-auto px-4 md:px-6">
