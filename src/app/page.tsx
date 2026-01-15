@@ -79,10 +79,10 @@ export default function Home() {
     <div className="flex min-h-screen flex-col bg-background text-foreground">
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative bg-gradient-to-b from-destructive/60 via-black to-black py-12 text-white">
+        <section className="relative bg-gradient-to-b from-destructive/60 via-black to-black py-8 text-white">
           <div className="container mx-auto flex flex-col items-center gap-6 px-4 text-center md:px-6">
              <Image
-                src="https://i.imgur.com/tEcK86m.png"
+                src="https://i.imgur.com/Vi89iLG.png"
                 alt="Night Guardian Logo"
                 width={180}
                 height={40}
