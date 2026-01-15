@@ -199,18 +199,6 @@ export default function Home() {
             </section>
         )}
 
-        {/* Solution Presentation Section */}
-        <section className="py-12 md:py-24 bg-secondary">
-          <div className="container mx-auto px-4 md:px-6">
-            <div className="mx-auto max-w-3xl text-center">
-              <h2 className="font-headline text-3xl tracking-tight">O que é a Rotina 3-3-3?</h2>
-              <p className="mt-4 text-lg text-muted-foreground">
-                É uma sequência prática e fácil de aplicar que organiza os três pilares da noite do bebê: a <span className="font-bold text-primary">preparação</span>, a <span className="font-bold text-primary">sequência</span> de ações e a <span className="font-bold text-primary">resposta</span> aos despertares. O objetivo é simples: dar a você o controle e a clareza que precisa.
-              </p>
-            </div>
-          </div>
-        </section>
-
         {/* How it works Section */}
         <section className="py-12 md:py-24">
             <div className="container mx-auto px-4 md:px-6">
