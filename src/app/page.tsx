@@ -82,7 +82,7 @@ export default function Home() {
 
       {/* Hero Section */}
       <main className="flex-1">
-        <section className="relative -mt-20 flex min-h-[550px] items-center justify-center overflow-hidden py-20 pt-24 text-center text-primary-foreground md:min-h-[650px]">
+        <section className="relative -mt-12 flex min-h-[550px] items-center justify-center overflow-hidden py-20 pt-24 text-center text-primary-foreground md:min-h-[650px]">
           {motherBabyNight && (
             <Image
               src={motherBabyNight.imageUrl}
@@ -110,6 +110,9 @@ export default function Home() {
           <div className="container mx-auto px-4 md:px-6">
             <div className="mx-auto max-w-4xl">
               <VSLPlayer />
+              <p className="mt-6 text-center text-lg text-muted-foreground">
+                O passo a passo da rotina que organiza a noite do seu bebê e devolve sua paz.
+              </p>
               <div className="mt-6 flex justify-center">
                 <Button size="lg" className="w-full h-14 text-lg font-bold bg-primary hover:bg-primary/90">
                   QUERO SAIR DO CAOS NOTURNO AGORA
