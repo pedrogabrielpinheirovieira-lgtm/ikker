@@ -82,21 +82,22 @@ export default function Home() {
 
       {/* Hero Section */}
       <main className="flex-1">
-        <section className="relative -mt-24 flex min-h-[550px] items-center justify-center overflow-hidden py-20 pt-32 text-center md:min-h-[650px]">
+        <section className="relative -mt-24 flex min-h-[550px] items-center justify-center overflow-hidden py-20 pt-32 text-center text-primary-foreground md:min-h-[650px]">
           {motherBabyNight && (
             <Image
               src={motherBabyNight.imageUrl}
               alt={motherBabyNight.description}
               fill
-              className="absolute inset-0 h-full w-full object-cover object-center opacity-20"
+              className="absolute inset-0 h-full w-full object-cover object-center opacity-10"
               data-ai-hint={motherBabyNight.imageHint}
               priority
             />
           )}
+          <div className="absolute inset-0 bg-gradient-to-b from-destructive/30 via-destructive/60 to-black"></div>
           <div className="container relative z-10 mx-auto px-4 md:px-6">
             <h1 className="font-headline text-3xl md:text-4xl lg:text-5xl tracking-tight max-w-4xl mx-auto">
               A rotina que pode ajudar seu bebê a{' '}
-              <span className="text-destructive">
+              <span className="text-white drop-shadow-lg">
                 "Dormir Até 12 HORAS"
               </span>{' '}
               POR NOITE
