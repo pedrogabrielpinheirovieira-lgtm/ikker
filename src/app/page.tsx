@@ -174,7 +174,7 @@ export default function Home() {
               <h2 className="font-headline text-3xl md:text-4xl tracking-tight">Tenha acesso a noites mais tranquilas</h2>
                <p className="mt-4 text-lg text-muted-foreground">Menos do que o preço de uma noite em claro tentando de tudo.</p>
               <div className="my-8">
-                 <p className="text-2xl text-red-400 line-through">De R$379</p>
+                 <p className="text-2xl text-red-500 line-through">De R$379</p>
                  <p className="text-5xl md:text-6xl font-bold text-primary">Por apenas R$37,90</p>
                  <p className="mt-2 text-muted-foreground">(Acesso vitalício)</p>
               </div>
@@ -192,7 +192,7 @@ export default function Home() {
                     <div className="mx-auto max-w-4xl flex flex-col items-center gap-8 text-center">
                         <Image src={authorPhoto.imageUrl} alt="Foto da autora" width={150} height={150} className="rounded-full object-cover shadow-lg" data-ai-hint={authorPhoto.imageHint} />
                         <div>
-                            <h2 className="font-headline text-3xl tracking-tight text-red-400">Criado por uma mãe, para mães.</h2>
+                            <h2 className="font-headline text-3xl tracking-tight text-red-500">Criado por uma mãe, para mães.</h2>
                             <h3 className="mt-4 font-headline text-4xl tracking-tight text-white">
                                 Vou te ensinar a <span className="text-primary">ROTINA 3-3-3</span>
                             </h3>
