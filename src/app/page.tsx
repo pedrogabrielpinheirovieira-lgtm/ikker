@@ -231,51 +231,6 @@ export default function Home() {
             </section>
         )}
 
-        {/* Testimonials Section */}
-        <section className="py-12 md:py-24">
-          <div className="container mx-auto px-4 md:px-6">
-            <h2 className="text-center font-headline text-3xl tracking-tight mb-12">
-              Elas saíram do caos e encontraram previsibilidade
-            </h2>
-            <div className="mx-auto max-w-6xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {testimonials.map((testimonial) => {
-                const avatarImage = PlaceHolderImages.find(
-                  (img) => img.id === testimonial.avatarId
-                );
-                return (
-                  <Card key={testimonial.id} className="flex flex-col bg-card shadow-lg">
-                    <CardContent className="pt-6 flex-1 flex flex-col">
-                      <blockquote className="text-muted-foreground text-base flex-1">
-                        "{testimonial.text}"
-                      </blockquote>
-                      <div className="mt-4 flex items-center gap-4">
-                        <Avatar>
-                          {avatarImage && (
-                            <AvatarImage
-                              src={avatarImage.imageUrl}
-                              alt={testimonial.name}
-                              data-ai-hint={avatarImage.imageHint}
-                            />
-                          )}
-                          <AvatarFallback>
-                            {testimonial.name.charAt(0)}
-                          </AvatarFallback>
-                        </Avatar>
-                        <div>
-                          <p className="font-bold text-foreground">
-                            {testimonial.name}
-                          </p>
-                           <p className="text-sm text-muted-foreground">Mãe Verificada</p>
-                        </div>
-                      </div>
-                    </CardContent>
-                  </Card>
-                );
-              })}
-            </div>
-          </div>
-        </section>
-
         {/* For / Not For Section */}
         <section className="py-12 md:py-24 bg-secondary">
           <div className="container mx-auto px-4 md:px-6">
