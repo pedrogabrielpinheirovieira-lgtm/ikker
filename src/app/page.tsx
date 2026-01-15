@@ -5,7 +5,6 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
-import { Header } from '@/components/landing/header';
 import { Footer } from '@/components/landing/footer';
 import { VSLPlayer } from '@/components/landing/vsl-player';
 import { AiPlaygroundTroubleshoot } from '@/components/landing/ai-playground-troubleshoot';
@@ -78,7 +77,6 @@ export default function Home() {
 
   return (
     <div className="flex min-h-screen flex-col bg-background text-foreground">
-      <Header />
 
       {/* Hero Section */}
       <main className="flex-1">
@@ -94,7 +92,15 @@ export default function Home() {
             />
           )}
           <div className="absolute inset-0 bg-gradient-to-b from-destructive/30 via-destructive/60 to-black"></div>
-          <div className="container relative z-10 mx-auto px-4 pt-16 md:px-6">
+          <div className="container relative z-10 mx-auto px-4 md:px-6">
+            <Image
+              src="https://i.imgur.com/tEcK86m.png"
+              alt="Night Guardian Logo"
+              width={150}
+              height={33}
+              className="object-contain mx-auto mb-4"
+              priority
+            />
             <h1 className="font-headline text-3xl tracking-tight mx-auto max-w-4xl md:text-4xl lg:text-5xl">
               A rotina que pode ajudar seu bebê a{' '}
               <span className="text-red-400 drop-shadow-lg">
