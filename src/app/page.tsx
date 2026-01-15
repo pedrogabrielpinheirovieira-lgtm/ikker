@@ -150,6 +150,23 @@ export default function Home() {
           </div>
         </section>
 
+        {/* Social Proof Section */}
+        <section className="py-12 md:py-24 bg-secondary">
+          <div className="container mx-auto px-4 md:px-6">
+            <div className="mx-auto max-w-4xl text-center">
+              <h2 className="font-headline text-3xl tracking-tight">
+                Não é sobre fazer o <span className="text-primary">bebê dormir</span>. É sobre você ter paz.
+              </h2>
+              <p className="mt-4 text-lg text-muted-foreground">
+                Uma sequência simples que organiza a noite do seu bebê e tira você do improviso da madrugada.
+              </p>
+            </div>
+            <div className="mt-12 mx-auto max-w-5xl grid grid-cols-1 md:grid-cols-2 gap-4">
+              <Image src="https://i.imgur.com/anf7k9C.png" alt="Prova social 1" width={500} height={500} className="w-full rounded-lg shadow-md" />
+              <Image src="https://i.imgur.com/MZrnhBI.png" alt="Prova social 2" width={500} height={500} className="w-full rounded-lg shadow-md" />
+            </div>
+          </div>
+        </section>
 
          {/* AI Troubleshoot Section */}
         <section className="py-12 md:py-24">
