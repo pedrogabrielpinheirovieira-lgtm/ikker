@@ -76,7 +76,7 @@ export default function Home() {
     <div className="flex min-h-screen flex-col bg-background text-foreground">
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative bg-gradient-to-b from-destructive/60 via-black to-black py-8 text-white">
+        <section className="relative bg-gradient-to-b from-red-900/80 via-black to-black py-8 text-white">
           <div className="container mx-auto flex flex-col items-center gap-6 px-4 text-center md:px-6">
              <Image
                 src="https://i.imgur.com/Vi89iLG.png"
@@ -139,11 +139,10 @@ export default function Home() {
                 </CardContent>
               </Card>
             </div>
-            <div className="w-full max-w-2xl">
+            <div className="w-full max-w-2xl mt-6">
               <Button
-                variant="destructive"
                 size="lg"
-                className="h-14 w-full text-lg font-bold"
+                className="h-14 w-full text-lg font-bold bg-red-500 hover:bg-red-600 text-white"
               >
                 Quero organizar a noite do meu bebê agora
               </Button>
