@@ -63,6 +63,14 @@ export default function Home() {
         {/* New Video Section */}
         <section className="py-12 md:py-24 bg-card">
           <div className="container mx-auto flex flex-col items-center gap-6 px-4 md:px-6">
+            <div className="w-full max-w-2xl mb-6">
+              <Button
+                size="lg"
+                className="h-14 w-full text-lg font-bold bg-red-500 hover:bg-red-600 text-white"
+              >
+                Quero organizar a noite do meu bebê agora
+              </Button>
+            </div>
             <div className="mx-auto w-full max-w-3xl">
               <Card className="overflow-hidden shadow-lg">
                 <CardContent className="p-0">
@@ -75,14 +83,6 @@ export default function Home() {
                   />
                 </CardContent>
               </Card>
-            </div>
-            <div className="w-full max-w-2xl mt-6">
-              <Button
-                size="lg"
-                className="h-14 w-full text-lg font-bold bg-red-500 hover:bg-red-600 text-white"
-              >
-                Quero organizar a noite do meu bebê agora
-              </Button>
             </div>
           </div>
         </section>
@@ -178,6 +178,14 @@ export default function Home() {
         {/* New Image and CTA Section */}
         <section className="py-12 md:py-24 bg-card">
           <div className="container mx-auto flex flex-col items-center gap-6 px-4 md:px-6">
+            <div className="w-full max-w-2xl mt-6">
+              <Button
+                size="lg"
+                className="h-14 w-full text-lg font-bold bg-primary hover:bg-primary/90"
+              >
+                Quero organizar a noite do meu bebê agora
+              </Button>
+            </div>
             <div className="mx-auto w-full max-w-4xl">
               <Image
                 src="https://imgur.com/T3QRzc0.png"
@@ -187,14 +195,6 @@ export default function Home() {
                 layout="responsive"
                 className="rounded-lg shadow-lg"
               />
-            </div>
-            <div className="w-full max-w-2xl mt-6">
-              <Button
-                size="lg"
-                className="h-14 w-full text-lg font-bold bg-primary hover:bg-primary/90"
-              >
-                Quero organizar a noite do meu bebê agora
-              </Button>
             </div>
           </div>
         </section>
