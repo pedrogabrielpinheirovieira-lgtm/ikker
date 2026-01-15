@@ -7,7 +7,7 @@ export function Footer() {
       <div className="container mx-auto flex flex-col items-center justify-between gap-4 px-4 py-8 md:flex-row md:px-6">
         <div className="flex items-center gap-2">
            <Image 
-            src="https://i.imgur.com/EjFbx4z.png"
+            src="https://i.imgur.com/tEcK86m.png"
             alt="Night Guardian Logo"
             width={150}
             height={33}
