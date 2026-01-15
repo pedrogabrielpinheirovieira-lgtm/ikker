@@ -20,8 +20,8 @@ export function VSLPlayer() {
   }, []);
 
   return (
-    <Card className="overflow-hidden shadow-2xl">
-      <div className="aspect-video relative bg-black">
+    <Card className="overflow-hidden shadow-2xl w-full max-w-sm mx-auto">
+      <div className="aspect-[9/16] relative bg-black">
         <div id={`vstr_${VTURB_SCRIPT_ID}`}></div>
       </div>
     </Card>
