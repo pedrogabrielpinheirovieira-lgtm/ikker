@@ -239,7 +239,7 @@ export default function Home() {
                     <div className="mx-auto max-w-4xl flex flex-col md:flex-row items-center gap-8 text-center md:text-left">
                         <Image src={authorPhoto.imageUrl} alt="Foto da autora" width={150} height={150} className="rounded-full object-cover shadow-lg" data-ai-hint={authorPhoto.imageHint} />
                         <div>
-                            <h2 className="font-headline text-3xl tracking-tight">Criado por uma mãe, para mães.</h2>
+                            <h2 className="font-headline text-3xl tracking-tight text-red-400">Criado por uma mãe, para mães.</h2>
                             <p className="mt-4 text-lg text-muted-foreground">
                                 Eu não sou médica nem especialista do sono com diplomas na parede. Sou uma mãe que, no auge da exaustão e do desespero, desenvolveu um método que funcionou. A Rotina 3-3-3 nasceu da minha própria necessidade de ordem em meio ao caos.
                             </p>
