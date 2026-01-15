@@ -157,7 +157,7 @@ export default function Home() {
             <div className="w-full max-w-2xl">
               <Button
                 size="lg"
-                className="h-14 w-full text-lg font-bold bg-red-400 hover:bg-red-500 text-white"
+                className="h-14 w-full text-lg font-bold bg-red-500 hover:bg-red-600 text-white"
               >
                 Quero organizar a noite do meu bebê AGORA
               </Button>
