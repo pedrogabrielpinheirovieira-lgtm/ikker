@@ -82,7 +82,7 @@ export default function Home() {
 
       {/* Hero Section */}
       <main className="flex-1">
-        <section className="relative flex min-h-[550px] items-center justify-center overflow-hidden py-20 pt-28 text-center text-primary-foreground md:min-h-[650px]">
+        <section className="relative flex min-h-[550px] flex-col items-center justify-center overflow-hidden py-20 text-center text-primary-foreground md:min-h-[650px]">
           {motherBabyNight && (
             <Image
               src={motherBabyNight.imageUrl}
@@ -94,8 +94,8 @@ export default function Home() {
             />
           )}
           <div className="absolute inset-0 bg-gradient-to-b from-destructive/30 via-destructive/60 to-black"></div>
-          <div className="container relative z-10 mx-auto px-4 md:px-6">
-            <h1 className="font-headline text-3xl md:text-4xl lg:text-5xl tracking-tight max-w-4xl mx-auto">
+          <div className="container relative z-10 mx-auto px-4 pt-16 md:px-6">
+            <h1 className="font-headline text-3xl tracking-tight mx-auto max-w-4xl md:text-4xl lg:text-5xl">
               A rotina que pode ajudar seu bebê a{' '}
               <span className="text-red-400 drop-shadow-lg">
                 Dormir Até 12 HORAS
@@ -110,7 +110,7 @@ export default function Home() {
           <div className="container mx-auto px-4 md:px-6">
             <div className="mx-auto max-w-4xl">
               <VSLPlayer />
-              <p className="mt-6 text-center text-lg text-primary-foreground">
+              <p className="mt-6 text-center text-lg text-white">
                 O passo a passo da rotina que organiza a noite do seu bebê e devolve sua paz.
               </p>
               <div className="mt-6 flex justify-center">
