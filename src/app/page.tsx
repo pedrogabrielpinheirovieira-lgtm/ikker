@@ -189,10 +189,13 @@ export default function Home() {
         {authorPhoto && (
             <section className="py-12 md:py-24 bg-secondary">
                 <div className="container mx-auto px-4 md:px-6">
-                    <div className="mx-auto max-w-4xl flex flex-col md:flex-row items-center gap-8 text-center md:text-left">
+                    <div className="mx-auto max-w-4xl flex flex-col items-center gap-8 text-center">
                         <Image src={authorPhoto.imageUrl} alt="Foto da autora" width={150} height={150} className="rounded-full object-cover shadow-lg" data-ai-hint={authorPhoto.imageHint} />
                         <div>
                             <h2 className="font-headline text-3xl tracking-tight text-red-400">Criado por uma mãe, para mães.</h2>
+                            <h3 className="mt-4 font-headline text-4xl tracking-tight text-white">
+                                Vou te ensinar a <span className="text-primary">ROTINA 3-3-3</span>
+                            </h3>
                         </div>
                     </div>
                 </div>
