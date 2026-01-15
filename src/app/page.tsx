@@ -78,7 +78,7 @@ export default function Home() {
         <section className="relative bg-gradient-to-b from-red-900/80 via-black to-black py-4 text-white">
           <div className="container mx-auto flex flex-col items-center gap-6 px-4 text-center md:px-6">
              <Image
-                src="https://i.imgur.com/Vi89iLG.png"
+                src="https://i.imgur.com/83wwiV5.png"
                 alt="Night Guardian Logo"
                 width={150}
                 height={40}
@@ -193,9 +193,6 @@ export default function Home() {
                         <Image src={authorPhoto.imageUrl} alt="Foto da autora" width={150} height={150} className="rounded-full object-cover shadow-lg" data-ai-hint={authorPhoto.imageHint} />
                         <div>
                             <h2 className="font-headline text-3xl tracking-tight text-red-400">Criado por uma mãe, para mães.</h2>
-                            <p className="mt-4 text-lg text-muted-foreground">
-                                Eu não sou médica nem especialista do sono com diplomas na parede. Sou uma mãe que, no auge da exaustão e do desespero, desenvolveu um método que funcionou. A Rotina 3-3-3 nasceu da minha própria necessidade de ordem em meio ao caos.
-                            </p>
                         </div>
                     </div>
                 </div>
