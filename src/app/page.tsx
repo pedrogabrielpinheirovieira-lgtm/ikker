@@ -1,46 +1,10 @@
 import Image from 'next/image';
-import { Check, X } from 'lucide-react';
 
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Footer } from '@/components/landing/footer';
 import { VSLPlayer } from '@/components/landing/vsl-player';
-
-const ForSection = ({
-  title,
-  items,
-  icon: Icon,
-  variant,
-}: {
-  title: string;
-  items: string[];
-  icon: React.ElementType;
-  variant: 'pro' | 'con';
-}) => {
-  const iconColor =
-    variant === 'pro' ? 'text-green-500' : 'text-destructive';
-  return (
-    <div
-      className={`rounded-lg border-2 p-6 ${
-        variant === 'pro' ? 'border-green-500' : 'border-destructive'
-      }`}
-    >
-      <h3 className="mb-4 flex items-center gap-3 text-xl font-bold">
-        <Icon className={`h-7 w-7 ${iconColor}`} />
-        {title}
-      </h3>
-      <ul className="space-y-2 text-muted-foreground">
-        {items.map((item, index) => (
-          <li key={index} className="flex items-start gap-2">
-            <Icon className={`mt-1 h-4 w-4 flex-shrink-0 ${iconColor}`} />
-            <span>{item}</span>
-          </li>
-        ))}
-      </ul>
-    </div>
-  );
-};
 
 export default function Home() {
   const authorPhoto = PlaceHolderImages.find((img) => img.id === 'author-photo');
@@ -135,8 +99,8 @@ export default function Home() {
               </p>
             </div>
             <div className="mt-12 mx-auto max-w-5xl grid grid-cols-1 md:grid-cols-2 gap-4">
-              <Image src="https://i.imgur.com/anf7k9C.png" alt="Prova social 1" width={500} height={500} className="w-full rounded-lg shadow-md" />
-              <Image src="https://i.imgur.com/MZrnhBI.png" alt="Prova social 2" width={500} height={500} className="w-full rounded-lg shadow-md" />
+              <Image src="https://imgur.com/anf7k9C.png" alt="Prova social 1" width={500} height={500} className="w-full rounded-lg shadow-md" />
+              <Image src="https://imgur.com/MZrnhBI.png" alt="Prova social 2" width={500} height={500} className="w-full rounded-lg shadow-md" />
             </div>
           </div>
         </section>
@@ -209,36 +173,6 @@ export default function Home() {
                     </div>
                 </div>
             </div>
-        </section>
-
-        {/* For / Not For Section */}
-        <section className="py-12 md:py-24 bg-secondary">
-          <div className="container mx-auto px-4 md:px-6">
-            <div className="mx-auto max-w-5xl grid grid-cols-1 md:grid-cols-2 gap-8">
-              <ForSection
-                title="Para quem é a Rotina 3-3-3?"
-                icon={Check}
-                variant="pro"
-                items={[
-                  'Para mães exaustas que buscam previsibilidade.',
-                  'Para quem precisa de um plano claro para a noite.',
-                  'Para quem quer se sentir mais segura e no controle.',
-                  'Para quem entende que o foco é a rotina, não um milagre.',
-                ]}
-              />
-              <ForSection
-                title="Para quem NÃO é?"
-                icon={X}
-                variant="con"
-                items={[
-                  'Para quem busca uma fórmula mágica para o bebê nunca mais acordar.',
-                  'Para quem quer aplicar técnicas de deixar o bebê chorando.',
-                  'Para quem não está disposta a testar e ajustar uma rotina.',
-                  'Para quem procura conselhos médicos.',
-                ]}
-              />
-            </div>
-          </div>
         </section>
 
         {/* Guarantee Section */}
