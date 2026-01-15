@@ -17,7 +17,7 @@ export default function Home() {
         <section className="relative bg-gradient-to-b from-red-900/80 via-black to-black py-4 text-white">
           <div className="container mx-auto flex flex-col items-center gap-6 px-4 text-center md:px-6">
              <Image
-                src="https://i.imgur.com/83wwiV5.png"
+                src="https://i.imgur.com/klVSgC6.png"
                 alt="Night Guardian Logo"
                 width={150}
                 height={40}
