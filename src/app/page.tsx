@@ -85,7 +85,7 @@ export default function Home() {
               <h2 className="font-headline text-3xl md:text-4xl tracking-tight">Tenha acesso a noites mais tranquilas</h2>
                <p className="mt-4 text-lg text-muted-foreground">Menos do que o preço de uma noite em claro tentando de tudo.</p>
               <div className="my-8">
-                 <p className="text-2xl text-red-500 line-through">De R$379</p>
+                 <p className="text-2xl text-red-400 line-through">De R$379</p>
                  <p className="text-5xl md:text-6xl font-bold text-primary">Por apenas R$37,90</p>
                  <p className="mt-2 text-muted-foreground">(Acesso vitalício)</p>
               </div>
@@ -157,9 +157,9 @@ export default function Home() {
             <div className="w-full max-w-2xl">
               <Button
                 size="lg"
-                className="h-14 w-full text-lg font-bold bg-red-500 hover:bg-red-600 text-white"
+                className="h-14 w-full text-lg font-bold bg-red-400 hover:bg-red-500 text-white"
               >
-                Quero organizar a noite do meu bebê agora
+                Quero organizar a noite do meu bebê AGORA
               </Button>
             </div>
             <div className="mx-auto w-full max-w-4xl mt-6">
