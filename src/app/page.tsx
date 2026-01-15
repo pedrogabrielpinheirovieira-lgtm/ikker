@@ -110,7 +110,7 @@ export default function Home() {
           <div className="container mx-auto px-4 md:px-6">
             <div className="mx-auto max-w-4xl">
               <VSLPlayer />
-              <p className="mt-6 text-center text-lg text-muted-foreground">
+              <p className="mt-6 text-center text-lg text-primary-foreground">
                 O passo a passo da rotina que organiza a noite do seu bebê e devolve sua paz.
               </p>
               <div className="mt-6 flex justify-center">
