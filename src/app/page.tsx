@@ -112,22 +112,8 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Deep Identification Section */}
-        <section className="py-12 md:py-24 bg-secondary">
-          <div className="container mx-auto px-4 md:px-6">
-            <div className="mx-auto max-w-3xl text-center">
-              <h2 className="font-headline text-3xl tracking-tight">
-                Se você se sente assim, você não está sozinha.
-              </h2>
-              <p className="mt-4 text-lg text-muted-foreground">
-                Acordar de hora em hora, a casa em silêncio, e a única companhia é o cansaço e a sensação de que você está fazendo tudo errado. A culpa pesa, a mente não descansa e cada choro do bebê parece um alarme de que você está falhando.
-              </p>
-            </div>
-          </div>
-        </section>
-        
         {/* Guilt Break Section */}
-        <section className="py-12 md:py-24">
+        <section className="py-12 md:py-24 bg-secondary">
            <div className="container mx-auto px-4 md:px-6">
             <div className="mx-auto max-w-3xl text-center p-8 bg-card border-2 border-primary rounded-xl shadow-lg">
               <h2 className="font-headline text-3xl tracking-tight text-primary">
@@ -142,7 +128,7 @@ export default function Home() {
 
         {/* Before & After Section */}
         {beforeAfterBaby && (
-          <section className="py-12 md:py-24 bg-secondary">
+          <section className="py-12 md:py-24 bg-card">
             <div className="container mx-auto px-4 md:px-6">
               <div className="mx-auto max-w-5xl">
                 <Card className="overflow-hidden shadow-lg">
