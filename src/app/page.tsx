@@ -60,33 +60,6 @@ export default function Home() {
           </div>
         </section>
 
-        {/* New Video Section */}
-        <section className="py-12 md:py-24 bg-card">
-          <div className="container mx-auto flex flex-col items-center gap-6 px-4 md:px-6">
-            <div className="w-full max-w-2xl mb-6">
-              <Button
-                size="lg"
-                className="h-14 w-full text-lg font-bold bg-red-500 hover:bg-red-600 text-white"
-              >
-                Quero organizar a noite do meu bebê agora
-              </Button>
-            </div>
-            <div className="mx-auto w-full max-w-3xl">
-              <Card className="overflow-hidden shadow-lg">
-                <CardContent className="p-0">
-                  <Image
-                    src="https://i.imgur.com/oN45wnC.png"
-                    alt="Video placeholder"
-                    width={1080}
-                    height={608}
-                    layout="responsive"
-                  />
-                </CardContent>
-              </Card>
-            </div>
-          </div>
-        </section>
-
         {/* Social Proof Section */}
         <section className="py-12 md:py-24 bg-secondary">
           <div className="container mx-auto px-4 md:px-6">
@@ -132,8 +105,11 @@ export default function Home() {
                         <div>
                             <h2 className="font-headline text-3xl tracking-tight text-red-400">Criado por uma mãe, para mães.</h2>
                             <h3 className="mt-4 font-headline text-4xl tracking-tight text-white">
-                                Vou te ensinar a <span className="text-primary">ROTINA 3-3-3</span>
+                                Vou te ensinar passo a passo da <span className="text-primary">ROTINA 3-3-3</span>
                             </h3>
+                        </div>
+                        <div className="mt-4 border-t-2 border-primary/50 pt-6 text-center">
+                          <p className="text-lg text-foreground">+ de <span className="font-bold">5.000 mães</span> em todo o Brasil já transformaram suas noites com a rotina que é referência no país.</p>
                         </div>
                     </div>
                 </div>
@@ -178,15 +154,15 @@ export default function Home() {
         {/* New Image and CTA Section */}
         <section className="py-12 md:py-24 bg-card">
           <div className="container mx-auto flex flex-col items-center gap-6 px-4 md:px-6">
-            <div className="w-full max-w-2xl mt-6">
+            <div className="w-full max-w-2xl">
               <Button
                 size="lg"
-                className="h-14 w-full text-lg font-bold bg-primary hover:bg-primary/90"
+                className="h-14 w-full text-lg font-bold bg-red-500 hover:bg-red-600 text-white"
               >
                 Quero organizar a noite do meu bebê agora
               </Button>
             </div>
-            <div className="mx-auto w-full max-w-4xl">
+            <div className="mx-auto w-full max-w-4xl mt-6">
               <Image
                 src="https://imgur.com/T3QRzc0.png"
                 alt="Rotina 3-3-3 Bônus"
