@@ -167,25 +167,6 @@ export default function Home() {
           </div>
         </section>
         
-        {/* Differentiation Section */}
-        {noCry && (
-            <section className="py-12 md:py-24">
-                <div className="container mx-auto px-4 md:px-6">
-                    <div className="mx-auto max-w-4xl grid md:grid-cols-2 gap-8 items-center bg-card p-8 rounded-lg shadow-xl border">
-                        <div className="relative h-64 w-full rounded-lg overflow-hidden">
-                             <Image src={noCry.imageUrl} alt="Mãe confortando o bebê" fill className="object-cover" data-ai-hint={noCry.imageHint} />
-                        </div>
-                        <div className="text-center md:text-left">
-                            <h2 className="font-headline text-3xl tracking-tight">Sem choro, com acolhimento.</h2>
-                            <p className="mt-4 text-lg text-muted-foreground">
-                                Neste método, não existe técnica de abandono emocional. A prioridade é acalmar o bebê e dar segurança à mãe, construindo uma relação de confiança.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </section>
-        )}
-        
         {/* Solution Presentation Section */}
         <section className="py-12 md:py-24 bg-secondary">
           <div className="container mx-auto px-4 md:px-6">
