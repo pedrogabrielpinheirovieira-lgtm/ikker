@@ -5,7 +5,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Footer } from '@/components/landing/footer';
 import { VSLPlayer } from '@/components/landing/vsl-player';
-import { Trophy, Users } from 'lucide-react';
+import { ShieldCheck, Trophy, Users } from 'lucide-react';
 
 export default function Home() {
   const authorPhoto = PlaceHolderImages.find((img) => img.id === 'author-photo');
@@ -105,7 +105,7 @@ export default function Home() {
                         <Image src={authorPhoto.imageUrl} alt="Foto da autora" width={150} height={150} className="rounded-full object-cover shadow-lg" data-ai-hint={authorPhoto.imageHint} />
                         <div>
                             <h2 className="font-headline text-3xl tracking-tight text-red-400">Criado por uma mãe, para mães.</h2>
-                            <h3 className="mt-4 font-headline text-4xl tracking-tight text-white">
+                            <h3 className="mt-4 font-headline text-4xl tracking-tight">
                                 Vou te ensinar passo a passo da <span className="text-primary">ROTINA 3-3-3</span>
                             </h3>
                         </div>
@@ -186,7 +186,8 @@ export default function Home() {
         {/* Guarantee Section */}
         <section className="py-12 md:py-24 bg-secondary">
             <div className="container mx-auto px-4 md:px-6">
-                <div className="mx-auto max-w-2xl text-center">
+                <div className="mx-auto max-w-2xl text-center flex flex-col items-center gap-4">
+                     <ShieldCheck className="w-16 h-16 text-primary" />
                      <h2 className="font-headline text-3xl tracking-tight">Risco Zero para você</h2>
                      <p className="mt-4 text-lg text-muted-foreground">Você tem 7 dias para testar a rotina. Se por qualquer motivo você achar que não é para você, basta pedir o reembolso. Simples assim.</p>
                 </div>
