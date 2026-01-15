@@ -7,7 +7,6 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Footer } from '@/components/landing/footer';
 import { VSLPlayer } from '@/components/landing/vsl-player';
-import { AiPlaygroundTroubleshoot } from '@/components/landing/ai-playground-troubleshoot';
 
 const testimonials = [
   {
@@ -164,15 +163,6 @@ export default function Home() {
             <div className="mt-12 mx-auto max-w-5xl grid grid-cols-1 md:grid-cols-2 gap-4">
               <Image src="https://i.imgur.com/anf7k9C.png" alt="Prova social 1" width={500} height={500} className="w-full rounded-lg shadow-md" />
               <Image src="https://i.imgur.com/MZrnhBI.png" alt="Prova social 2" width={500} height={500} className="w-full rounded-lg shadow-md" />
-            </div>
-          </div>
-        </section>
-
-         {/* AI Troubleshoot Section */}
-        <section className="py-12 md:py-24">
-          <div className="container mx-auto px-4 md:px-6">
-            <div className="mx-auto max-w-4xl">
-              <AiPlaygroundTroubleshoot />
             </div>
           </div>
         </section>
