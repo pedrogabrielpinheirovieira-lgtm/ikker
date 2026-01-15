@@ -75,14 +75,14 @@ export default function Home() {
     <div className="flex min-h-screen flex-col bg-background text-foreground">
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative bg-gradient-to-b from-red-900/80 via-black to-black py-8 text-white">
+        <section className="relative bg-gradient-to-b from-red-900/80 via-black to-black py-4 text-white">
           <div className="container mx-auto flex flex-col items-center gap-6 px-4 text-center md:px-6">
              <Image
                 src="https://i.imgur.com/Vi89iLG.png"
                 alt="Night Guardian Logo"
-                width={180}
+                width={150}
                 height={40}
-                className="object-contain mb-4"
+                className="object-contain"
               />
             <h1 className="font-headline text-3xl tracking-tight text-white drop-shadow-md md:text-4xl lg:text-5xl">
               A rotina que pode ajudar seu bebê a<br />
@@ -167,6 +167,24 @@ export default function Home() {
           </div>
         </section>
         
+        {/* Offer Section */}
+        <section className="py-12 md:py-24">
+          <div className="container mx-auto px-4 md:px-6">
+            <Card className="mx-auto max-w-3xl text-center p-8 md:p-12 border-2 border-primary shadow-2xl">
+              <h2 className="font-headline text-3xl md:text-4xl tracking-tight">Tenha acesso a noites mais tranquilas</h2>
+               <p className="mt-4 text-lg text-muted-foreground">Menos do que o preço de uma noite em claro tentando de tudo.</p>
+              <div className="my-8">
+                 <p className="text-2xl text-muted-foreground line-through">De R$379</p>
+                 <p className="text-5xl md:text-6xl font-bold text-primary">Por apenas R$37,90</p>
+                 <p className="mt-2 text-muted-foreground">(Acesso vitalício)</p>
+              </div>
+              <Button size="lg" className="w-full h-14 text-lg font-bold bg-primary hover:bg-primary/90">
+                QUERO ACESSO IMEDIATO À ROTINA 3-3-3
+              </Button>
+            </Card>
+          </div>
+        </section>
+
         {/* Solution Presentation Section */}
         <section className="py-12 md:py-24 bg-secondary">
           <div className="container mx-auto px-4 md:px-6">
@@ -261,24 +279,6 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Offer Section */}
-        <section className="py-12 md:py-24">
-          <div className="container mx-auto px-4 md:px-6">
-            <Card className="mx-auto max-w-3xl text-center p-8 md:p-12 border-2 border-primary shadow-2xl">
-              <h2 className="font-headline text-3xl md:text-4xl tracking-tight">Tenha acesso a noites mais tranquilas</h2>
-               <p className="mt-4 text-lg text-muted-foreground">Menos do que o preço de uma noite em claro tentando de tudo.</p>
-              <div className="my-8">
-                 <p className="text-2xl text-muted-foreground line-through">De R$379</p>
-                 <p className="text-5xl md:text-6xl font-bold text-primary">Por apenas R$37,90</p>
-                 <p className="mt-2 text-muted-foreground">(Acesso vitalício)</p>
-              </div>
-              <Button size="lg" className="w-full h-14 text-lg font-bold bg-primary hover:bg-primary/90">
-                QUERO ACESSO IMEDIATO À ROTINA 3-3-3
-              </Button>
-            </Card>
-          </div>
-        </section>
-        
         {/* Guarantee Section */}
         <section className="py-12 md:py-24 bg-secondary">
             <div className="container mx-auto px-4 md:px-6">
