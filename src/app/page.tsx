@@ -97,8 +97,8 @@ export default function Home() {
           <div className="container relative z-10 mx-auto px-4 md:px-6">
             <h1 className="font-headline text-3xl md:text-4xl lg:text-5xl tracking-tight max-w-4xl mx-auto">
               A rotina que pode ajudar seu bebê a{' '}
-              <span className="text-white drop-shadow-lg">
-                "Dormir Até 12 HORAS"
+              <span className="text-destructive drop-shadow-lg">
+                Dormir Até 12 HORAS
               </span>{' '}
               POR NOITE
             </h1>
