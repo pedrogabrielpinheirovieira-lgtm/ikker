@@ -90,8 +90,8 @@ export default function Home() {
                  <p className="text-5xl md:text-6xl font-bold text-primary">Por apenas R$37,90</p>
                  <p className="mt-2 text-muted-foreground">(Acesso vitalício)</p>
               </div>
-              <Button size="lg" className="w-full h-14 text-sm md:text-base font-bold bg-primary hover:bg-primary/90">
-                QUERO ACESSO IMEDIATO À ROTINA 3-3-3
+              <Button size="lg" className="w-full h-14 text-lg md:text-xl font-bold bg-primary hover:bg-primary/90">
+                ACESSAR ROTINA 3-3-3
               </Button>
             </Card>
           </div>
