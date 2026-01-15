@@ -86,7 +86,7 @@ export default function Home() {
                 alt="Night Guardian Logo"
                 width={180}
                 height={40}
-                className="object-contain"
+                className="object-contain mb-4"
               />
             <h1 className="font-headline text-3xl tracking-tight text-white drop-shadow-md md:text-4xl lg:text-5xl">
               A rotina que pode ajudar seu bebê a<br />
@@ -96,7 +96,7 @@ export default function Home() {
               POR NOITE
             </h1>
             
-            <div className="w-full max-w-4xl">
+            <div className="w-full max-w-sm">
               <VSLPlayer />
             </div>
 
