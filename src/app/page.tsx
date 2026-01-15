@@ -77,46 +77,24 @@ export default function Home() {
 
   return (
     <div className="flex min-h-screen flex-col bg-background text-foreground">
-
-      {/* Hero Section */}
       <main className="flex-1">
-        <section className="relative flex flex-col items-center justify-start overflow-hidden pt-12 text-center text-primary-foreground">
-          {motherBabyNight && (
-            <Image
-              src={motherBabyNight.imageUrl}
-              alt={motherBabyNight.description}
-              fill
-              className="absolute inset-0 h-full w-full object-cover object-center opacity-10"
-              data-ai-hint={motherBabyNight.imageHint}
-              priority
-            />
-          )}
-          <div className="absolute inset-0 bg-gradient-to-b from-destructive/30 via-destructive/60 to-black"></div>
-          <div className="container relative z-10 mx-auto px-4 pt-12 md:px-6">
-            <Image
-              src="https://i.imgur.com/tEcK86m.png"
-              alt="Night Guardian Logo"
-              width={150}
-              height={33}
-              className="object-contain mx-auto mb-4"
-              priority
-            />
-            <h1 className="font-headline text-3xl tracking-tight mx-auto max-w-4xl md:text-4xl lg:text-5xl">
-              A rotina que pode ajudar seu bebê a{' '}
-              <span className="text-red-400 drop-shadow-lg">
-                Dormir Até 12 HORAS
-              </span>{' '}
-              POR NOITE
-            </h1>
-          </div>
-        </section>
-
-        {/* VSL Section */}
-        <section className="-mt-64 md:-mt-80 pb-12 md:pb-24">
+        {/* Hero Section */}
+        <section className="relative bg-gradient-to-b from-destructive/60 via-black to-black py-12 md:py-16 text-white">
           <div className="container mx-auto px-4 md:px-6">
-            <div className="mx-auto max-w-4xl">
-              <VSLPlayer />
-              <p className="mt-6 text-center text-lg text-white">
+            <div className="mx-auto max-w-4xl text-center">
+              <div className="relative">
+                <VSLPlayer />
+                <div className="absolute inset-0 flex items-center justify-center bg-black/50 pointer-events-none p-4">
+                   <h1 className="font-headline text-3xl tracking-tight text-white drop-shadow-md md:text-4xl lg:text-5xl">
+                    A rotina que pode ajudar seu bebê a<br/>
+                    <span className="text-red-400 drop-shadow-lg">
+                      Dormir Até 12 HORAS
+                    </span>{' '}
+                    POR NOITE
+                  </h1>
+                </div>
+              </div>
+              <p className="mt-6 text-lg text-white">
                 O passo a passo da rotina que organiza a noite do seu bebê e devolve sua paz.
               </p>
               <div className="mt-6 flex justify-center">
