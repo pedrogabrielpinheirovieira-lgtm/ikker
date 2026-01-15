@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Footer } from '@/components/landing/footer';
 import { VSLPlayer } from '@/components/landing/vsl-player';
+import { Trophy, Users } from 'lucide-react';
 
 export default function Home() {
   const authorPhoto = PlaceHolderImages.find((img) => img.id === 'author-photo');
@@ -72,8 +73,8 @@ export default function Home() {
               </p>
             </div>
             <div className="mt-12 mx-auto max-w-5xl grid grid-cols-1 md:grid-cols-2 gap-4">
-              <Image src="https://imgur.com/anf7k9C.png" alt="Prova social 1" width={500} height={500} className="w-full rounded-lg shadow-md" />
-              <Image src="https://imgur.com/MZrnhBI.png" alt="Prova social 2" width={500} height={500} className="w-full rounded-lg shadow-md" />
+              <Image src="https://i.imgur.com/anf7k9C.png" alt="Prova social 1" width={500} height={500} className="w-full rounded-lg shadow-md" />
+              <Image src="https://i.imgur.com/MZrnhBI.png" alt="Prova social 2" width={500} height={500} className="w-full rounded-lg shadow-md" />
             </div>
           </div>
         </section>
@@ -85,7 +86,7 @@ export default function Home() {
               <h2 className="font-headline text-3xl md:text-4xl tracking-tight">Tenha acesso a noites mais tranquilas</h2>
                <p className="mt-4 text-lg text-muted-foreground">Menos do que o preço de uma noite em claro tentando de tudo.</p>
               <div className="my-8">
-                 <p className="text-2xl text-red-400 line-through">De R$379</p>
+                 <p className="text-2xl text-red-500 line-through">De R$379</p>
                  <p className="text-5xl md:text-6xl font-bold text-primary">Por apenas R$37,90</p>
                  <p className="mt-2 text-muted-foreground">(Acesso vitalício)</p>
               </div>
@@ -108,8 +109,15 @@ export default function Home() {
                                 Vou te ensinar passo a passo da <span className="text-primary">ROTINA 3-3-3</span>
                             </h3>
                         </div>
-                        <div className="mt-4 border-t-2 border-primary/50 pt-6 text-center">
-                          <p className="text-lg text-foreground">+ de <span className="font-bold">5.000 mães</span> em todo o Brasil já transformaram suas noites com a rotina que é referência no país.</p>
+                         <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-8 text-center border-t-2 border-primary/50 pt-8 w-full max-w-2xl">
+                            <div className="flex flex-col items-center gap-2">
+                                <Trophy className="w-10 h-10 text-primary" />
+                                <p className="text-lg text-foreground">A rotina que é referência no país.</p>
+                            </div>
+                            <div className="flex flex-col items-center gap-2">
+                                <Users className="w-10 h-10 text-primary" />
+                                <p className="text-lg text-foreground">+ de <span className="font-bold">5.000 mães</span> em todo o Brasil já transformaram suas noites.</p>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -157,7 +165,7 @@ export default function Home() {
             <div className="w-full max-w-2xl">
               <Button
                 size="lg"
-                className="h-14 w-full text-lg font-bold bg-red-500 hover:bg-red-600 text-white"
+                className="h-14 w-full text-lg font-bold bg-red-600 hover:bg-red-700 text-white"
               >
                 Quero organizar a noite do meu bebê AGORA
               </Button>
