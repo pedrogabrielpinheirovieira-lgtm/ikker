@@ -92,7 +92,7 @@ export default function Home() {
             />
           )}
           <div className="absolute inset-0 bg-gradient-to-b from-destructive/30 via-destructive/60 to-black"></div>
-          <div className="container relative z-10 mx-auto px-4 md:px-6">
+          <div className="container relative z-10 mx-auto px-4 pt-12 md:px-6">
             <Image
               src="https://i.imgur.com/tEcK86m.png"
               alt="Night Guardian Logo"
@@ -112,7 +112,7 @@ export default function Home() {
         </section>
 
         {/* VSL Section */}
-        <section className="-mt-32 md:-mt-48 pb-12 md:pb-24">
+        <section className="-mt-64 md:-mt-80 pb-12 md:pb-24">
           <div className="container mx-auto px-4 md:px-6">
             <div className="mx-auto max-w-4xl">
               <VSLPlayer />
