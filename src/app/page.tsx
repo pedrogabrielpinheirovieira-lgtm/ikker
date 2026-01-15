@@ -80,7 +80,7 @@ export default function Home() {
 
       {/* Hero Section */}
       <main className="flex-1">
-        <section className="relative flex min-h-[550px] flex-col items-center justify-center overflow-hidden py-20 text-center text-primary-foreground md:min-h-[650px]">
+        <section className="relative flex min-h-[550px] flex-col items-center justify-start overflow-hidden pt-12 text-center text-primary-foreground md:min-h-[650px]">
           {motherBabyNight && (
             <Image
               src={motherBabyNight.imageUrl}
