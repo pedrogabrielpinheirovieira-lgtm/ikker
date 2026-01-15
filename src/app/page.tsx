@@ -70,9 +70,6 @@ export default function Home() {
     (img) => img.id === 'mother-baby-night'
   );
   const authorPhoto = PlaceHolderImages.find((img) => img.id === 'author-photo');
-  const beforeAfterBaby = PlaceHolderImages.find(
-    (img) => img.id === 'before-after-baby'
-  );
   const noCry = PlaceHolderImages.find((img) => img.id === 'no-cry');
 
   return (
@@ -126,35 +123,25 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Before & After Section */}
-        {beforeAfterBaby && (
-          <section className="py-12 md:py-24 bg-card">
-            <div className="container mx-auto px-4 md:px-6">
-              <div className="mx-auto max-w-5xl">
-                <Card className="overflow-hidden shadow-lg">
-                  <div className="grid grid-cols-1 md:grid-cols-2">
-                    <div className="p-6 md:p-8 bg-muted/50">
-                      <h3 className="text-2xl font-bold text-destructive">ANTES</h3>
-                      <p className="mt-2 text-muted-foreground text-lg">Noites sem previsibilidade. Cansaço, choro e desespero a cada despertar.</p>
-                    </div>
-                     <div className="relative h-64 md:h-auto">
-                        <Image src={beforeAfterBaby.imageUrl} alt="Bebê chorando à noite" fill className="object-cover" data-ai-hint="baby crying" />
-                    </div>
-                  </div>
-                   <div className="grid grid-cols-1 md:grid-cols-2">
-                     <div className="relative h-64 md:h-auto order-last md:order-first">
-                        <Image src={beforeAfterBaby.imageUrl} alt="Bebê dormindo em paz" fill className="object-cover scale-x-[-1]" data-ai-hint="baby sleeping" />
-                    </div>
-                    <div className="p-6 md:p-8 bg-card">
-                       <h3 className="text-2xl font-bold text-primary">DEPOIS</h3>
-                      <p className="mt-2 text-muted-foreground text-lg">Rotina clara. Mais previsibilidade e menos caos emocional para você e seu bebê.</p>
-                    </div>
-                  </div>
-                </Card>
-              </div>
+        {/* New Video Section */}
+        <section className="py-12 md:py-24 bg-card">
+          <div className="container mx-auto px-4 md:px-6">
+            <div className="mx-auto max-w-3xl">
+              <Card className="overflow-hidden shadow-lg">
+                <CardContent className="p-0">
+                  <Image
+                    src="https://i.imgur.com/oN45wnC.png"
+                    alt="Video placeholder"
+                    width={1080}
+                    height={608}
+                    layout="responsive"
+                  />
+                </CardContent>
+              </Card>
             </div>
-          </section>
-        )}
+          </div>
+        </section>
+
 
          {/* AI Troubleshoot Section */}
         <section className="py-12 md:py-24">
