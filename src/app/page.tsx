@@ -79,29 +79,35 @@ export default function Home() {
     <div className="flex min-h-screen flex-col bg-background text-foreground">
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative bg-gradient-to-b from-destructive/60 via-black to-black py-12 md:py-16 text-white">
-          <div className="container mx-auto px-4 md:px-6">
-            <div className="mx-auto max-w-4xl text-center">
-              <div className="relative">
-                <VSLPlayer />
-                <div className="absolute inset-0 flex items-center justify-center bg-black/50 pointer-events-none p-4">
-                   <h1 className="font-headline text-3xl tracking-tight text-white drop-shadow-md md:text-4xl lg:text-5xl">
-                    A rotina que pode ajudar seu bebê a<br/>
-                    <span className="text-red-400 drop-shadow-lg">
-                      Dormir Até 12 HORAS
-                    </span>{' '}
-                    POR NOITE
-                  </h1>
-                </div>
-              </div>
-              <p className="mt-6 text-lg text-white">
-                O passo a passo da rotina que organiza a noite do seu bebê e devolve sua paz.
-              </p>
-              <div className="mt-6 flex justify-center">
-                <Button size="lg" className="w-full h-14 text-lg font-bold bg-primary hover:bg-primary/90">
-                  QUERO SAIR DO CAOS NOTURNO AGORA
-                </Button>
-              </div>
+        <section className="relative bg-gradient-to-b from-destructive/60 via-black to-black py-12 text-white">
+          <div className="container mx-auto flex flex-col items-center gap-6 px-4 text-center md:px-6">
+             <Image
+                src="https://i.imgur.com/tEcK86m.png"
+                alt="Night Guardian Logo"
+                width={180}
+                height={40}
+                className="object-contain"
+              />
+            <h1 className="font-headline text-3xl tracking-tight text-white drop-shadow-md md:text-4xl lg:text-5xl">
+              A rotina que pode ajudar seu bebê a<br />
+              <span className="text-red-400 drop-shadow-lg">
+                Dormir Até 12 HORAS
+              </span>{' '}
+              POR NOITE
+            </h1>
+            
+            <div className="w-full max-w-4xl">
+              <VSLPlayer />
+            </div>
+
+            <p className="text-lg text-white">
+              O passo a passo da rotina que organiza a noite do seu bebê e devolve sua paz.
+            </p>
+
+            <div className="w-full max-w-2xl">
+              <Button size="lg" className="h-14 w-full text-lg font-bold bg-primary hover:bg-primary/90">
+                QUERO SAIR DO CAOS NOTURNO AGORA
+              </Button>
             </div>
           </div>
         </section>
