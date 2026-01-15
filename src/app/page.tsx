@@ -4,30 +4,8 @@ import { Check, X } from 'lucide-react';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Footer } from '@/components/landing/footer';
 import { VSLPlayer } from '@/components/landing/vsl-player';
-
-const testimonials = [
-  {
-    id: 1,
-    name: 'Juliana P.',
-    avatarId: 'testimonial-mother-1',
-    text: 'Eu estava no meu limite. Achei que não ia aguentar. A rotina 3-3-3 não fez milagre, mas me deu PREVISIBILIDADE. Saber o que esperar já aliviou 80% do meu cansaço. O Lucas agora emenda 4, 5 horas de sono. Para mim, isso é tudo.',
-  },
-  {
-    id: 2,
-    name: 'Fernanda L.',
-    avatarId: 'testimonial-mother-2',
-    text: 'Eu só precisava de um norte. A Rotina 3-3-3 me deu isso. A Beatriz ainda acorda, mas agora eu sei o que fazer, não entro mais em pânico. A sensação de ter o controle de volta não tem preço. Funciona mesmo!',
-  },
-  {
-    id: 3,
-    name: 'Carla S.',
-    avatarId: 'testimonial-mother-3',
-    text: 'O melhor é a clareza. Eu sei o que esperar e não me sinto mais perdida ou culpada quando ele acorda. A gente se ajusta e volta a dormir. Simples assim. Recomendo para todas as mães que estão se sentindo sozinhas nessa.',
-  },
-];
 
 const ForSection = ({
   title,
@@ -65,11 +43,7 @@ const ForSection = ({
 };
 
 export default function Home() {
-  const motherBabyNight = PlaceHolderImages.find(
-    (img) => img.id === 'mother-baby-night'
-  );
   const authorPhoto = PlaceHolderImages.find((img) => img.id === 'author-photo');
-  const noCry = PlaceHolderImages.find((img) => img.id === 'no-cry');
 
   return (
     <div className="flex min-h-screen flex-col bg-background text-foreground">
@@ -192,7 +166,7 @@ export default function Home() {
                     <div className="mx-auto max-w-4xl flex flex-col items-center gap-8 text-center">
                         <Image src={authorPhoto.imageUrl} alt="Foto da autora" width={150} height={150} className="rounded-full object-cover shadow-lg" data-ai-hint={authorPhoto.imageHint} />
                         <div>
-                            <h2 className="font-headline text-3xl tracking-tight text-red-500">Criado por uma mãe, para mães.</h2>
+                            <h2 className="font-headline text-3xl tracking-tight text-red-400">Criado por uma mãe, para mães.</h2>
                             <h3 className="mt-4 font-headline text-4xl tracking-tight text-white">
                                 Vou te ensinar a <span className="text-primary">ROTINA 3-3-3</span>
                             </h3>
