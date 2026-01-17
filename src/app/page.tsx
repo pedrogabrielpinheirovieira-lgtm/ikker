@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import Link from 'next/link';
 
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Button } from '@/components/ui/button';
@@ -40,9 +41,11 @@ export default function Home() {
             </p>
 
             <div className="w-full max-w-2xl">
-              <Button size="lg" className="h-14 w-full text-base md:text-lg font-bold bg-primary hover:bg-primary/90">
-                QUERO SAIR DO CAOS NOTURNO AGORA
-              </Button>
+              <Link href="https://sun.eduzz.com/60EEPXGD03" target="_blank" rel="noopener noreferrer" className="w-full">
+                <Button size="lg" className="h-14 w-full text-base font-bold bg-primary hover:bg-primary/90 md:text-lg">
+                  QUERO SAIR DO CAOS NOTURNO AGORA
+                </Button>
+              </Link>
             </div>
           </div>
         </section>
@@ -90,9 +93,11 @@ export default function Home() {
                  <p className="text-5xl md:text-6xl font-bold text-primary">Por apenas R$37,90</p>
                  <p className="mt-2 text-muted-foreground">(Acesso vitalício)</p>
               </div>
-              <Button size="lg" className="w-full h-14 text-lg md:text-xl font-bold bg-primary hover:bg-primary/90">
-                ACESSAR ROTINA 3-3-3
-              </Button>
+              <Link href="https://sun.eduzz.com/60EEPXGD03" target="_blank" rel="noopener noreferrer" className="w-full">
+                <Button size="lg" className="w-full h-14 text-lg md:text-xl font-bold bg-primary hover:bg-primary/90">
+                  ACESSAR ROTINA 3-3-3
+                </Button>
+              </Link>
             </Card>
           </div>
         </section>
@@ -163,12 +168,14 @@ export default function Home() {
         <section className="py-12 md:py-24 bg-card">
           <div className="container mx-auto flex flex-col items-center gap-6 px-4 md:px-6">
             <div className="w-full max-w-2xl">
-              <Button
-                size="lg"
-                className="h-14 w-full text-base md:text-lg font-bold bg-red-600 hover:bg-red-700 text-white"
-              >
-                Quero organizar a noite do meu bebê AGORA
-              </Button>
+              <Link href="https://sun.eduzz.com/60EEPXGD03" target="_blank" rel="noopener noreferrer" className="w-full">
+                <Button
+                  size="lg"
+                  className="h-14 w-full text-base md:text-lg font-bold bg-red-600 hover:bg-red-700 text-white"
+                >
+                  Quero organizar a noite do meu bebê AGORA
+                </Button>
+              </Link>
             </div>
             <div className="mx-auto w-full max-w-4xl mt-6">
               <Image
@@ -200,9 +207,11 @@ export default function Home() {
             <div className="mx-auto max-w-3xl text-center">
               <h2 className="font-headline text-3xl tracking-tight">Você não é uma mãe ruim. Você só precisava de orientação.</h2>
               <div className="mt-8 flex justify-center">
-                 <Button size="lg" className="w-full max-w-md h-14 text-lg font-bold bg-primary hover:bg-primary/90">
-                    QUERO ORGANIZAR MINHAS NOITES AGORA
-                </Button>
+                <Link href="https://sun.eduzz.com/60EEPXGD03" target="_blank" rel="noopener noreferrer" className="w-full max-w-md">
+                   <Button size="lg" className="w-full h-14 text-lg font-bold bg-primary hover:bg-primary/90">
+                      QUERO ORGANIZAR MINHAS NOITES AGORA
+                  </Button>
+                </Link>
               </div>
             </div>
           </div>
