@@ -41,7 +41,7 @@ export default function Home() {
             </p>
 
             <div className="w-full max-w-2xl">
-              <Link href="https://sun.eduzz.com/60EEPXGD03" target="_blank" rel="noopener noreferrer" className="w-full">
+              <Link href="#offer-section" className="w-full">
                 <Button size="lg" className="h-14 w-full text-base font-bold bg-primary hover:bg-primary/90 md:text-lg">
                   QUERO SAIR DO CAOS NOTURNO AGORA
                 </Button>
@@ -83,7 +83,7 @@ export default function Home() {
         </section>
         
         {/* Offer Section */}
-        <section className="py-12 md:py-24">
+        <section id="offer-section" className="py-12 md:py-24">
           <div className="container mx-auto px-4 md:px-6">
             <Card className="mx-auto max-w-3xl text-center p-8 md:p-12 border-2 border-primary shadow-2xl">
               <h2 className="font-headline text-3xl md:text-4xl tracking-tight">Tenha acesso a noites mais tranquilas</h2>
