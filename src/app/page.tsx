@@ -1,3 +1,5 @@
+'use client';
+
 import Image from 'next/image';
 import Link from 'next/link';
 
@@ -7,6 +9,12 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Footer } from '@/components/landing/footer';
 import { VSLPlayer } from '@/components/landing/vsl-player';
 import { ShieldCheck, Trophy, Users } from 'lucide-react';
+
+const handleCheckoutClick = () => {
+  if (typeof (window as any).fbq === 'function') {
+    (window as any).fbq('track', 'InitiateCheckout');
+  }
+};
 
 export default function Home() {
   const authorPhoto = PlaceHolderImages.find((img) => img.id === 'author-photo');
@@ -93,7 +101,7 @@ export default function Home() {
                  <p className="text-5xl md:text-6xl font-bold text-primary">Por apenas R$37,90</p>
                  <p className="mt-2 text-muted-foreground">(Acesso vitalício)</p>
               </div>
-              <Link href="https://sun.eduzz.com/60EEPXGD03" target="_blank" rel="noopener noreferrer" className="w-full">
+              <Link href="https://sun.eduzz.com/60EEPXGD03" target="_blank" rel="noopener noreferrer" className="w-full" onClick={handleCheckoutClick}>
                 <Button size="lg" className="w-full h-14 text-lg md:text-xl font-bold bg-primary hover:bg-primary/90">
                   ACESSAR ROTINA 3-3-3
                 </Button>

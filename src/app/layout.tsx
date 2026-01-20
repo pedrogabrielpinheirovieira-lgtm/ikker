@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { Toaster } from "@/components/ui/toaster"
 import './globals.css';
 import { ThemeProvider } from '@/components/theme-provider';
+import { FacebookPixel } from '@/components/analytics/facebook-pixel';
 
 export const metadata: Metadata = {
   title: 'Night Guardian | Transforme noites de caos em momentos de paz',
@@ -30,6 +31,7 @@ export default function RootLayout({
           {children}
           <Toaster />
         </ThemeProvider>
+        <FacebookPixel />
       </body>
     </html>
   );
