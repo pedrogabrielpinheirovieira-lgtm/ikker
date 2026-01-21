@@ -1,29 +1,34 @@
 'use client';
 
 import { useEffect } from 'react';
-import { Card } from '../ui/card';
 
-// ADICIONE SEU SCRIPT DA VTURB AQUI
-const VTURB_SCRIPT_ID = 'SEU_ID_DA_VTURB_AQUI';
+// These IDs are from the Vturb snippet provided by the user
+const ACCOUNT_ID = '30a34537-645c-49b8-badb-c48e0095f017';
+const PLAYER_ID = '6971666edd2fe7b48873e349';
 
 export function VSLPlayer() {
   useEffect(() => {
-    const script = document.createElement('script');
-    script.src = `https://scripts.vturbo.com.br/${VTURB_SCRIPT_ID}.js`;
-    script.async = true;
-    document.body.appendChild(script);
+    // Check if the script is already added to avoid duplicates
+    const scriptId = `vturb-script-${PLAYER_ID}`;
+    if (document.getElementById(scriptId)) {
+        return;
+    }
 
-    return () => {
-      // Limpa o script se o componente for desmontado
-      document.body.removeChild(script);
-    };
+    const script = document.createElement('script');
+    script.id = scriptId;
+    script.src = `https://scripts.converteai.net/${ACCOUNT_ID}/players/${PLAYER_ID}/v4/player.js`;
+    script.async = true;
+    document.head.appendChild(script);
+
   }, []);
 
+  // The Vturb script will automatically find this custom element by its ID and render the video player.
+  // The container div provides the consistent styling (shadow, rounded corners).
+  // The parent element in page.tsx controls the max-width.
   return (
-    <Card className="overflow-hidden shadow-2xl w-full max-w-sm mx-auto">
-      <div className="aspect-[9/16] relative bg-black">
-        <div id={`vstr_${VTURB_SCRIPT_ID}`}></div>
-      </div>
-    </Card>
+      <div className="overflow-hidden shadow-2xl w-full bg-black rounded-lg aspect-[9/16] relative">
+        {/* @ts-expect-error Vturb custom element */}
+        <vturb-smartplayer id={`vid-${PLAYER_ID}`}></vturb-smartplayer>
+    </div>
   );
 }
