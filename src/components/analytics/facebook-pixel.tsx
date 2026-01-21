@@ -3,7 +3,7 @@
 import Script from 'next/script'
 
 // SUBSTITUA 'YOUR_PIXEL_ID_HERE' PELO SEU ID REAL DO PIXEL DO FACEBOOK
-const FACEBOOK_PIXEL_ID = 'YOUR_PIXEL_ID_HERE' 
+const FACEBOOK_PIXEL_ID = '906657485172464' 
 
 declare global {
   interface Window {
