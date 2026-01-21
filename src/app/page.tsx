@@ -49,7 +49,7 @@ export default function Home() {
             </p>
 
             <div className="w-full max-w-2xl">
-              <Link href="#offer-section" className="w-full">
+              <Link href="#offer-section" className="w-full" onClick={handleCheckoutClick}>
                 <Button size="lg" className="h-14 w-full text-base font-bold bg-primary hover:bg-primary/90 md:text-lg">
                   QUERO SAIR DO CAOS NOTURNO AGORA
                 </Button>
@@ -176,7 +176,7 @@ export default function Home() {
         <section className="py-12 md:py-24 bg-card">
           <div className="container mx-auto flex flex-col items-center gap-6 px-4 md:px-6">
             <div className="w-full max-w-2xl">
-              <Link href="#offer-section" className="w-full">
+              <Link href="#offer-section" className="w-full" onClick={handleCheckoutClick}>
                 <Button
                   size="lg"
                   className="h-14 w-full text-base md:text-lg font-bold bg-red-600 hover:bg-red-700 text-white"
@@ -215,7 +215,7 @@ export default function Home() {
             <div className="mx-auto max-w-3xl text-center">
               <h2 className="font-headline text-3xl tracking-tight">Você não é uma mãe ruim. Você só precisava de orientação.</h2>
               <div className="mt-8 flex justify-center">
-                <Link href="#offer-section" className="w-full max-w-md">
+                <Link href="#offer-section" className="w-full max-w-md" onClick={handleCheckoutClick}>
                    <Button size="lg" className="w-full h-14 text-lg font-bold bg-primary hover:bg-primary/90">
                       QUERO ORGANIZAR MINHAS NOITES AGORA
                   </Button>
