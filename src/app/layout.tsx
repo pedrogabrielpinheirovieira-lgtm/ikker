@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Script from 'next/script';
 import { Toaster } from "@/components/ui/toaster"
 import './globals.css';
 import { ThemeProvider } from '@/components/theme-provider';
@@ -46,6 +47,38 @@ export default function RootLayout({
           <Toaster />
         </ThemeProvider>
         <FacebookPixel />
+        <Script
+            src="https://cdn.utmify.com.br/scripts/utms/latest.js"
+            data-utmify-prevent-xcod-sck
+            data-utmify-prevent-subids
+            strategy="afterInteractive"
+        />
+        <Script id="back-redirect" strategy="afterInteractive">
+          {`
+            // ALTERE O LINK PARA A PÁGINA QUE QUISER MOSTRAR QUANDO O USUÁRIO TENTAR SAIR
+            const link = 'https://meubackredirect.com.br';
+
+            function setBackRedirect(url) {
+              let urlBackRedirect = url;
+              urlBackRedirect = urlBackRedirect.trim() +
+                (urlBackRedirect.indexOf('?') > 0 ? '&' : '?') +
+                document.location.search.replace('?', '').toString();
+
+              history.pushState({}, '', location.href);
+              history.pushState({}, '', location.href);
+              history.pushState({}, '', location.href);
+
+              window.addEventListener('popstate', () => {
+                console.log('onpopstate', urlBackRedirect);
+                setTimeout(() => {
+                  location.href = urlBackRedirect;
+                }, 1);
+              });
+            }
+
+            setBackRedirect(link);
+          `}
+        </Script>
       </body>
     </html>
   );
