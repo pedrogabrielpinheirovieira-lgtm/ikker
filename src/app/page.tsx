@@ -18,6 +18,8 @@ const handleCheckoutClick = () => {
 
 export default function Home() {
   const authorPhoto = PlaceHolderImages.find((img) => img.id === 'author-photo');
+  const originalAuthorPhoto = PlaceHolderImages.find((img) => img.id === 'original-author-photo');
+
 
   return (
     <div className="flex min-h-screen flex-col bg-background text-foreground">
@@ -117,7 +119,7 @@ export default function Home() {
                     <div className="mx-auto max-w-4xl flex flex-col items-center gap-8 text-center">
                         <Image src={authorPhoto.imageUrl} alt="Foto da autora" width={150} height={150} className="rounded-full object-cover shadow-lg" data-ai-hint={authorPhoto.imageHint} />
                         <div>
-                            <h2 className="font-headline text-3xl tracking-tight text-red-500">Criado por uma mãe, para mães.</h2>
+                            <h2 className="font-headline text-3xl tracking-tight text-red-700">Criado por uma mãe, para mães.</h2>
                             <h3 className="mt-4 font-headline text-4xl tracking-tight">
                                 Vou te ensinar passo a passo da <span className="text-primary">ROTINA 3-3-3</span>
                             </h3>
@@ -185,16 +187,18 @@ export default function Home() {
                 </Button>
               </Link>
             </div>
-            <div className="mx-auto w-full max-w-4xl mt-6">
-              <Image
-                src="https://imgur.com/T3QRzc0.png"
-                alt="Rotina 3-3-3 Bônus"
-                width={1280}
-                height={720}
-                layout="responsive"
-                className="rounded-lg shadow-lg"
-              />
-            </div>
+            {originalAuthorPhoto && (
+              <div className="mx-auto w-full max-w-4xl mt-6">
+                <Image
+                  src={originalAuthorPhoto.imageUrl}
+                  alt="Foto da autora"
+                  width={400}
+                  height={533}
+                  layout="responsive"
+                  className="rounded-lg shadow-lg"
+                />
+              </div>
+            )}
           </div>
         </section>
 

@@ -26,8 +26,14 @@
     },
     {
       "id": "author-photo",
+      "description": "Banner com os bônus da Rotina 3-3-3",
+      "imageUrl": "https://i.imgur.com/T3QRzc0.png",
+      "imageHint": "bonus banner"
+    },
+    {
+      "id": "original-author-photo",
       "description": "A friendly and relatable photo of the course author.",
-      "imageUrl": "https://images.unsplash.com/photo-1554151228-14d9def656e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwb3J0cmFpdCUyMHdvbWFufGVufDB8fHx8MTc2ODU5MjYwN3ww&ixlib=rb-4.1.0&q=80&w=400",
+      "imageUrl": "https://images.unsplash.com/photo-1554151228-14d9def656e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwb3J0cmFpdCUyMHdvbWFufGVufDB8fHx8MTc2ODU5MjYwN3ww&w=400",
       "imageHint": "woman portrait"
     },
     {
@@ -45,7 +51,7 @@
     {
       "id": "no-cry",
       "description": "A mother comforting her baby, representing a no-cry approach.",
-      "imageUrl": "https://images.unsplash.com/photo-1531899912999-f39443e45b98?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb3RoZXIlMjBjb21mb3J0aW5nJTIwYmFieXxlbnwwfHx8fDE3Njg5NjU0ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1531899912999-f394439443e45b98?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb3RoZXIlMjBjb21mb3J0aW5nJTIwYmFieXxlbnwwfHx8fDE3Njg5NjU0ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "mother comforting baby"
     }
   ]
