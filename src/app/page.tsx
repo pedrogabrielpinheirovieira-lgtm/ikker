@@ -102,7 +102,7 @@ export default function Home() {
                  <p className="text-5xl md:text-6xl font-bold text-primary">Por apenas R$27,90</p>
                  <p className="mt-2 text-muted-foreground">(Acesso vitalício)</p>
               </div>
-              <Link href="https://sun.eduzz.com/60EEPXGD03" target="_blank" rel="noopener noreferrer" className="w-full" onClick={handleCheckoutClick}>
+              <Link href="https://rotina333.orbitpages.online/" target="_blank" rel="noopener noreferrer" className="w-full" onClick={handleCheckoutClick}>
                 <Button size="lg" className="w-full h-14 text-lg md:text-xl font-bold bg-primary hover:bg-primary/90">
                   ACESSAR ROTINA 3-3-3
                 </Button>
