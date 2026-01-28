@@ -85,9 +85,8 @@ export default function Home() {
                 Uma sequência simples que organiza a noite do seu bebê e tira você do improviso da madrugada.
               </p>
             </div>
-            <div className="mt-12 mx-auto max-w-5xl grid grid-cols-1 md:grid-cols-2 gap-4">
-              <Image src="https://i.imgur.com/anf7k9C.png" alt="Prova social 1" width={500} height={500} className="w-full rounded-lg shadow-md" />
-              <Image src="https://i.imgur.com/MZrnhBI.png" alt="Prova social 2" width={500} height={500} className="w-full rounded-lg shadow-md" />
+            <div className="mt-12 mx-auto max-w-md grid grid-cols-1 gap-4">
+              <Image src="https://i.imgur.com/MZrnhBI.png" alt="Prova social" width={500} height={500} className="w-full rounded-lg shadow-md" />
             </div>
           </div>
         </section>
@@ -187,17 +186,6 @@ export default function Home() {
                 </Button>
               </Link>
             </div>
-            {originalAuthorPhoto && (
-              <div className="mx-auto w-full max-w-4xl mt-6">
-                <Image
-                  src={originalAuthorPhoto.imageUrl}
-                  alt="Depoimento de uma cliente satisfeita"
-                  width={500}
-                  height={500}
-                  className="rounded-lg shadow-lg"
-                />
-              </div>
-            )}
           </div>
         </section>
 
