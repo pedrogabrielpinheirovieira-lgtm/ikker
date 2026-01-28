@@ -97,8 +97,8 @@ export default function Home() {
               <h2 className="font-headline text-3xl md:text-4xl tracking-tight">Tenha acesso a noites mais tranquilas</h2>
                <p className="mt-4 text-lg text-muted-foreground">Menos do que o preço de uma noite em claro tentando de tudo.</p>
               <div className="my-8">
-                 <p className="text-2xl text-red-500 line-through">De R$379</p>
-                 <p className="text-5xl md:text-6xl font-bold text-primary">Por apenas R$37,90</p>
+                 <p className="text-2xl text-red-500 line-through">De R$279</p>
+                 <p className="text-5xl md:text-6xl font-bold text-primary">Por apenas R$27,90</p>
                  <p className="mt-2 text-muted-foreground">(Acesso vitalício)</p>
               </div>
               <Link href="https://sun.eduzz.com/60EEPXGD03" target="_blank" rel="noopener noreferrer" className="w-full" onClick={handleCheckoutClick}>
