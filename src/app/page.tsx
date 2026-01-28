@@ -191,10 +191,9 @@ export default function Home() {
               <div className="mx-auto w-full max-w-4xl mt-6">
                 <Image
                   src={originalAuthorPhoto.imageUrl}
-                  alt="Foto da autora"
-                  width={400}
-                  height={533}
-                  layout="responsive"
+                  alt="Depoimento de uma cliente satisfeita"
+                  width={500}
+                  height={500}
                   className="rounded-lg shadow-lg"
                 />
               </div>
